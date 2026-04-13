@@ -1,0 +1,13 @@
+# Ignore artifacts and outputs
+artifacts/
+outputs/
+wandb/
+
+# Python
+__pycache__/
+*.pyc
+
+# Data files
+*.csv
+*.parquet
+*.pkl
